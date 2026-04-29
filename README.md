@@ -1,29 +1,27 @@
-<!-- HEADER -->
-
 <h1 align="center">⚡ Emil Mardanov</h1>
-<h3 align="center">Backend / Systems / Embedded Engineer</h3>
+<h3 align="center">Backend / Embedded Developer</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?lines=Backend+Developer;Embedded+Engineer;Systems+Builder;Python+Django+FastAPI;C/C%2B%2B+STM32&center=true&width=500&height=45">
+  <img src="https://readme-typing-svg.herokuapp.com/?lines=Backend+Developer;Embedded+Engineer;Django+%7C+FastAPI;C%2FC%2B%2B+STM32;Building+Real+Systems&center=true&width=500&height=45">
 </p>
 
 ---
 
-## 🚀 About Me
+## 🧠 About Me
 
-💻 Backend & Embedded developer with engineering mindset
-⚙️ Building systems from **low-level firmware → scalable backend APIs**
+Backend и embedded-разработчик с инженерным бэкграундом.
 
-* 🧠 Experience: Django, FastAPI, PostgreSQL, Redis
-* 🔧 Embedded: STM32, Arduino, ESP32
-* ⚡ Protocols: UART, SPI, I2C, CAN
-* 🐳 DevOps: Docker, Linux
+Работаю на стыке:
 
-🔥 Focused on building **real engineering systems, not pet scripts**
+* ⚙️ системного программирования
+* 🌐 backend-разработки
+* 🔌 embedded-систем
+
+💡 Фокус: создание **реальных инженерных систем**, а не учебных проектов
 
 ---
 
-## 🧠 Core Stack
+## 🛠 Tech Stack
 
 ### Backend
 
@@ -31,69 +29,104 @@
   <img src="https://skillicons.dev/icons?i=python,django,fastapi,postgres,redis,docker,linux,git"/>
 </p>
 
+* Django / DRF
+* FastAPI
+* PostgreSQL / SQL
+* REST API
+* Redis
+
+---
+
 ### Embedded
 
 <p>
   <img src="https://skillicons.dev/icons?i=c,cpp,arduino"/>
 </p>
 
----
-
-## 🔥 Featured Projects
-
-### 🚀 Neural IoT Platform (FLAGSHIP PROJECT)
-
-> Full backend + embedded ecosystem for smart devices
-
-* FastAPI microservices
-* MQTT communication
-* STM32 firmware integration
-* Real-time monitoring dashboard
-* Docker + Redis + Celery
-
-🧠 Why it’s strong:
-
-* combines backend + embedded (редкий стек)
-* показывает системное мышление
-
-👉 https://github.com/sonnygalyeon/neural-iot-platform
+* STM32 / Arduino / ESP32
+* UART, SPI, I2C, CAN
+* драйверы и прошивки
 
 ---
 
-### 🧠 Highload Forum (Production Ready)
+## 🚀 Projects
 
-> Reddit-like system with scalable architecture
+### 🛒 E-commerce Platform (Fullstack)
 
-* Django + DRF
-* JWT auth, roles, permissions
-* Redis caching + Celery tasks
-* PostgreSQL optimized queries
-* Rate limiting + pagination
+Интернет-магазин с полноценной backend-логикой
 
-🔥 Highlights:
+**Что реализовано:**
 
-* архитектура уровня продакшена
-* асинхронка и оптимизация
+* REST API (Django / DRF)
+* система пользователей и авторизации
+* корзина и оформление заказов
+* работа с PostgreSQL
+* взаимодействие frontend ↔ backend
 
-👉 https://github.com/sonnygalyeon/highload-forum
+**Стек:**
+Python, Django, DRF, React, PostgreSQL
 
 ---
 
-### ⚡ Hardware Control API
+### 💬 Forum Platform (Django + React)
 
-> Backend API для управления устройствами
+Платформа для общения пользователей
 
-* FastAPI + WebSockets
-* управление сервоприводами
-* real-time commands
-* async processing
+**Что реализовано:**
 
-🔥 Highlights:
+* регистрация, авторизация, роли
+* посты и комментарии
+* API на Django REST Framework
+* асинхронные задачи (Celery + Redis)
 
-* связка hardware + backend
-* real-time система
+**Стек:**
+Django, DRF, React, PostgreSQL, Redis, Celery
 
-👉 https://github.com/sonnygalyeon/hardware-control-api
+---
+
+### 🤖 Telegram Bots
+
+Telegram-боты с интеграцией API
+
+**Что реализовано:**
+
+* обработка команд
+* интеграция с внешними API
+* работа с базой данных
+* асинхронная логика
+
+**Стек:**
+Python, aiogram / pyTelegramBotAPI
+
+---
+
+### 🔧 Embedded Development
+
+Работа с микроконтроллерами и системным ПО
+
+**Что реализовано:**
+
+* драйверы: SPI, UART, CAN, I2C
+* управление сервоприводами (STM32)
+* тестовые системы на Arduino
+* взаимодействие между микроконтроллерами
+
+**Стек:**
+C / C++, STM32, Arduino
+
+---
+
+### 🖥 System Programming
+
+#### minishell
+
+* реализация Unix shell
+* работа с процессами и пайпами
+
+#### 3D Viewer
+
+* визуализация 3D моделей
+* управление сценой
 
 ---
 
@@ -106,11 +139,12 @@
 
 ---
 
-## 🧩 What I’m Building Now
+## 🎯 What I’m Focused On
 
-* 🚀 Scalable backend systems
-* ⚡ Embedded + cloud integration
-* 🧠 Distributed architectures
+* backend архитектура
+* асинхронные системы
+* интеграция hardware + backend
+* production-ready сервисы
 
 ---
 
@@ -122,5 +156,5 @@
 ---
 
 <p align="center">
-  ⚡ "From firmware to scalable systems"
+⚡ Backend + Embedded = Systems Engineering
 </p>
